@@ -1,0 +1,6 @@
+gcloud run deploy dataplex-metadata-agent \
+    --source . \
+    --region us-central1 \
+    --set-env-vars "GCP_PROJECT_ID=${PROJECT_ID}" \
+    --no-allow-unauthenticated \
+    --quiet

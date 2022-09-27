@@ -1,0 +1,6 @@
+gcloud services enable \
+    run.googleapis.com \
+    datacatalog.googleapis.com \
+    dataplex.googleapis.com \
+    datalineage.googleapis.com \
+    aiplatform.googleapis.com

@@ -1,0 +1,22 @@
+{
+    "gitlens.fileAnnotations.command": "heatmap",
+    "gitlens.views.repositories.includeWorkingTree": true,
+    "gitlens.views.repositories.showStashes": true,
+    "gitlens.views.repositories.showIncomingActivity": true,
+    "gitlens.views.repositories.compact": true,
+    "gitlens.views.repositories.branches.showStashes": true,
+    "gitlens.views.repositories.files.icon": "status",
+    "gitlens.graph.autoFetch.enabled": true,
+    "gitlens.graph.followTerminal.allowRepositorySwitching": true,
+    "gitlens.graph.minimap.reversed": true,
+    "gitlens.graph.sidebar.pinned": true,
+    "gitlens.graph.onlyFollowFirstParent": true,
+    "gitlens.graph.dimMergeCommits": true,
+    "gitlens.graph.showRemoteNames": true,
+    "gitlens.graph.lanes.folding.default": "all",
+    "gitlens.graph.changesColumn.enabled": true,
+    "gitlens.graph.refFindAutoHide": true,
+    "terminal.integrated.sendKeybindingsToShell": true,
+    "chat.upvoteAnimation": "confetti",
+    "containers.containerClient": "com.microsoft.visualstudio.containers.nerdctl"
+}
