@@ -18,5 +18,15 @@
     "gitlens.graph.refFindAutoHide": true,
     "terminal.integrated.sendKeybindingsToShell": true,
     "chat.upvoteAnimation": "confetti",
-    "containers.containerClient": "com.microsoft.visualstudio.containers.nerdctl"
+    "containers.containerClient": "com.microsoft.visualstudio.containers.nerdctl",
+    "gitlens.launchpad.indicator.label": "counts",
+    "gitlens.launchpad.indicator.icon": "default",
+    "gitlens.graph.scrollMarkers.additionalTypes": [
+        "localBranches",
+        "remoteBranches",
+        "pullRequests",
+        "stashes",
+        "wip",
+        "tags"
+    ]
 }

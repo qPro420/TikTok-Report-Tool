@@ -1,0 +1,48 @@
+Ask User
+Completed with input: {
+  "message": "How broad should the triage be? I’ll only read GitHub data and will not change issues, labels, or comments.",
+  "requestedSchema": {
+    "properties": {
+      "repositories": {
+        "type": "string",
+        "title": "Repository scope",
+        "description": "Choose which of your repositories to review.",
+        "oneOf": [
+          {
+            "const": "active",
+            "title": "All active repositories (recommended)"
+          },
+          {
+            "const": "top5",
+            "title": "Up to 5 most active repositories"
+          },
+          {
+            "const": "specified",
+            "title": "I’ll name the repositories"
+          }
+        ],
+        "default": "active"
+      },
+      "issue_limit": {
+        "type": "string",
+        "title": "Issue scope per repository",
+        "description": "Prioritize new or untriaged issues, then comparable precedent as needed.",
+        "oneOf": [
+          {
+            "const": "10",
+            "title": "Up to 10 candidate issues (recommended)"
+          },
+          {
+            "const": "25",
+            "title": "Up to 25 candidate issues"
+          },
+          {
+            "const": "all",
+            "title": "All open issues"
+          }
+        ],
+        "default": "10"
+      }
+    }
+  }
+}

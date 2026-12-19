@@ -37,13 +37,16 @@ async def run_metadata_audit(request: AuditRequest):
 
     # Calculate explainable score penalties
     penalties = 0
-    if lineage_results["lineage_gaps"]:
+    if lineage_results.get("lineage_gaps"):
         penalties += 30
-    if security_results["unclassified_pii_columns"]:
+
+    unclassified_pii = security_results.get("unclassified_pii_columns") or []
+    if unclassified_pii:
         penalties += 40
-    if drift_results["missing_table_description"]:
+
+    if drift_results.get("missing_table_description"):
         penalties += 15
-    if drift_results["missing_column_descriptions_count"] > 0:
+    if drift_results.get("missing_column_descriptions_count", 0) > 0:
         penalties += 15
 
     health_score = max(0, 100 - penalties)

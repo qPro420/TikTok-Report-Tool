@@ -29,10 +29,15 @@ class LineageAuditor:
         gaps = []
         if not links:
             gaps.append("CRITICAL_LINEAGE_GAP: No upstream or downstream lineage registered.")
-        elif not has_upstream:
-            gaps.append("ORPHAN_SOURCE_GAP: Table has downstream consumers but no documented source pipeline.")
-        elif not has_downstream:
-            gaps.append("TERMINAL_SINK_GAP: Table has upstream inputs but no registered downstream consumers.")
+        else:
+            if not has_upstream:
+                gaps.append(
+                    "ORPHAN_SOURCE_GAP: Table has downstream consumers but no documented source pipeline."
+                )
+            if not has_downstream:
+                gaps.append(
+                    "TERMINAL_SINK_GAP: Table has upstream inputs but no registered downstream consumers."
+                )
 
         return {
             "link_count": len(links),

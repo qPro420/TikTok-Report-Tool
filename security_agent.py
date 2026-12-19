@@ -40,7 +40,7 @@ class SecurityTaxonomyAuditor:
         """
 
         response = self.client.models.generate_content(
-            model="gemini-3-pro",
+            model="gemini-1.5-pro",
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_mime_type="application/json"
