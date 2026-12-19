@@ -28,5 +28,8 @@
         "stashes",
         "wip",
         "tags"
+    ],
+    "conventionalCommits.scopes": [
+        "REPORT"
     ]
 }
